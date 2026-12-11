@@ -463,6 +463,12 @@
   .fill-slate-100 {
     fill: var(--color-slate-100);
   }
+  .stroke-slate-600 {
+    stroke: var(--color-slate-600);
+  }
+  .stroke-1 {
+    stroke-width: 1;
+  }
   .p-2 {
     padding: calc(var(--spacing) * 2);
   }
