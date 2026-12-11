@@ -6,15 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Disponibilidad de ambientes | Gestión de ambientes Putumayo</title>
     <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./layout.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap">
 </head>
 
-<body class="grid min-h-screen grid-rows-[auto_1fr_auto] bg-slate-50 font-[Inter] text-slate-800">
+<body class="layout-app bg-slate-50 font-[Inter] text-slate-800">
     <a class="sr-only fixed left-4 top-4 z-50 rounded-md bg-white px-4 py-2 font-semibold text-indigo-800 shadow-lg focus:not-sr-only focus:outline-2 focus:outline-offset-2 focus:outline-indigo-700" href="#contenido">Saltar al contenido</a>
     <header class="relative border-b border-slate-200 bg-white shadow-sm">
-        <div class="mx-auto grid w-full max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 py-4 md:px-6 lg:px-8">
+        <div class="layout-header-inner">
             <a class="min-w-0 text-lg font-bold tracking-tight text-indigo-950" href="index.html">Gestión de ambientes e instructores</a>
             <details class="group relative justify-self-end md:justify-self-auto">
                 <summary class="flex cursor-pointer list-none items-center gap-2 rounded-md border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700 md:hidden">
@@ -35,7 +36,7 @@
             </details>
         </div>
     </header>
-    <main id="contenido" class="mx-auto grid w-full max-w-7xl content-start px-4 py-8 md:px-6 lg:px-8 lg:py-10">
+    <main id="contenido" class="layout-main">
         <h1 class="mb-3 text-3xl font-bold tracking-tight text-slate-950">Disponibilidad de ambientes</h1>
         <p class="mb-6 text-slate-600">Puerto Asís . Sede Centro . <strong class="font-semibold text-slate-900">Ambiente 103</strong> (capacidad 30, sistemas)</p>
         <ul class="mb-5 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-700" aria-label="Convenciones">
@@ -44,7 +45,7 @@
             <li class="flex items-center gap-2"><span class="size-3 rounded-sm bg-amber-500" aria-hidden="true"></span>En mantenimiento</li>
         </ul>
         <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700" tabindex="0" role="region" aria-label="Grilla semanal desplazable">
-            <div class="min-w-[900px]" role="table" aria-label="Disponibilidad semanal del Aula 101, Sede Centro">
+            <div class="grilla-semanal min-w-[900px]" role="table" aria-label="Disponibilidad semanal del Aula 101, Sede Centro">
                 <div class="grid grid-cols-7" role="row">
                     <span class="border-b border-r border-slate-200 bg-slate-100 px-3 py-3 text-sm font-semibold text-slate-800" role="columnheader">Franja</span>
                     <span class="border-b border-r border-slate-200 bg-slate-100 px-3 py-3 text-sm font-semibold text-slate-800" role="columnheader">Lunes</span>
@@ -148,7 +149,7 @@
         </div>
     </main>
     <footer class="border-t border-slate-200 bg-white">
-        <div class="mx-auto grid w-full max-w-7xl grid-cols-1 gap-2 px-4 py-5 text-sm text-slate-600 md:grid-cols-[1fr_auto] md:items-center md:px-6 lg:px-8">
+        <div class="layout-footer-inner text-sm text-slate-600">
             <p>Centro Agroforestal y Acuícola Arapaima - SENA Regional Putumayo</p>
         </div>
     </footer>

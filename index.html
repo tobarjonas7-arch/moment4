@@ -5,10 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gestión de ambientes e instructores | Putumayo</title>
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./layout.css" />
   </head>
-  <body class="grid min-h-screen grid-rows-[auto_1fr_auto] bg-slate-50 font-[Inter] text-slate-800">
+  <body class="layout-app bg-slate-50 font-[Inter] text-slate-800">
     <header class="border-b border-slate-200 bg-white shadow-sm">
-      <div class="mx-auto grid w-full max-w-7xl gap-4 px-4 py-4 md:px-6 lg:grid-cols-[1fr_auto] lg:items-center lg:px-8">
+      <div class="layout-header-inner">
         <a class="text-lg font-bold tracking-tight text-indigo-950" href="./index.html">Gestión de ambientes e instructores</a>
         <nav aria-label="Páginas del proyecto">
           <ul class="flex flex-wrap gap-1 sm:gap-2">
@@ -20,12 +21,12 @@
         </nav>
       </div>
     </header>
-    <main class="mx-auto grid w-full max-w-7xl content-start gap-6 px-4 py-8 md:px-6 lg:px-8 lg:py-10">
+    <main class="layout-main layout-main--gap">
       <section>
         <h1 class="text-3xl font-bold tracking-tight text-slate-950">Gestión de ambientes e instructores</h1>
         <p class="mt-2 text-slate-600">Consulta cursos, disponibilidad de ambientes e información de los municipios del Putumayo.</p>
       </section>
-      <nav aria-label="Accesos a las pantallas" class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <nav aria-label="Accesos a las pantallas" class="layout-access-grid">
         <a class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-indigo-300 hover:shadow-md" href="./detalle-curso.html">
           <h2 class="text-lg font-semibold text-indigo-950">Detalle del curso</h2>
           <p class="mt-2 text-sm text-slate-600">Consulta la información general y el horario semanal de una ficha.</p>
@@ -41,7 +42,7 @@
       </nav>
     </main>
     <footer class="border-t border-slate-200 bg-white">
-      <p class="mx-auto w-full max-w-7xl px-4 py-5 text-sm text-slate-600 md:px-6 lg:px-8">Centro Agroforestal y Acuícola Arapaima - SENA Regional Putumayo</p>
+      <p class="layout-footer-text text-sm text-slate-600">Centro Agroforestal y Acuícola Arapaima - SENA Regional Putumayo</p>
     </footer>
   </body>
 </html>
